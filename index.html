@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relasyon at Polygamy Perspektiba</title>
+    <style>
+        :root {
+            --pain-red: #ff4d4d;
+            --solution-green: #4caf50;
+            --neutral-gray: #f5f5f5;
+            --text-dark: #333;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--neutral-gray);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        h1 {
+            text-align: center;
+            color: var(--text-dark);
+            padding: 20px;
+            background: linear-gradient(to right, var(--pain-red), var(--solution-green));
+            margin: 0;
+            font-size: 1.8rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: var(--neutral-gray);
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+        
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+        
+        .pain-cell {
+            background-color: rgba(255, 77, 77, 0.1);
+            color: var(--pain-red);
+            font-weight: 500;
+        }
+        
+        .solution-cell {
+            background-color: rgba(76, 175, 80, 0.1);
+            color: var(--solution-green);
+            font-weight: 500;
+        }
+        
+        .math-cell {
+            font-family: 'Courier New', monospace;
+            background-color: #fff8dc;
+        }
+        
+        .emoji {
+            display: inline-block;
+            margin-right: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-dark);
+            font-style: italic;
+        }
+        
+        @media (max-width: 600px) {
+            table {
+                font-size: 0.9rem;
+            }
+            
+            th, td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Emosyonal na Relasyon at Polygamy Perspektiba</h1>
+        
+        <table id="relationshipTable">
+            <thead>
+                <tr>
+                    <th>Aspekto</th>
+                    <th>Pain sa Monogamy</th>
+                    <th>Polygamy Bilang Solusyon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="emoji">❤️</span>Pagmamahal</td>
+                    <td class="pain-cell">9 taon ng sakit mula sa hindi matagumpay na relasyon</td>
+                    <td class="solution-cell">Maraming kasintahan na tapat at tunay</td>
+                </tr>
+                <tr>
+                    <td><span class="emoji">⏱️</span>Oras</td>
+                    <td class="pain-cell">Limitadong oras sa isang tao (e.g., 24 oras / 1 kasintahan)</td>
+                    <td class="solution-cell">Matematika: 100 kasintahan / 24 oras = 14.4 minuto bawat isa</td>
+                </tr>
+                <tr>
+                    <td><span class="emoji">🚩</span>Mga Red Flags</td>
+                    <td class="pain-cell">Pagkawala ng tiwala, third-party, mabilis na move-on</td>
+                    <td class="solution-cell">Green flag: Transparency at mutual respect</td>
+                </tr>
+                <tr>
+                    <td><span class="emoji">💪</span>Sariling Halaga</td>
+                    <td class="pain-cell">50/50 porsyento ng oras/pagmamahal</td>
+                    <td class="solution-cell">Mahalin mo sarili mo: Libreng oras sa iba't ibang tao</td>
+                </tr>
+                <tr>
+                    <td><span class="emoji">😈</span>Revenge</td>
+                    <td class="pain-cell">Sakit ng pagkawala ng tiwala</td>
+                    <td class="solution-cell">Libo-libong jowas para ipakita na mas masaya ka</td>
+                </tr>
+                <tr>
+                    <td><span class="emoji">🤯</span>Konpyusyon</td>
+                    <td class="pain-cell">Sino ka sa buhay ng ex? Anak ni kabit?</td>
+                    <td class="solution-cell">Malinaw na boundary: Sariling espasyo at identidad</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="footer">
+            💔➡️💚 Remember: Healing comes first before exploring alternatives.<br>
+            Therapy helps process trauma and build healthy relationships.
+        </div>
+    </div>
+
+    <script>
+        // Add dynamic highlighting effect
+        document.addEventListener('DOMContentLoaded', function() {
+            const rows = document.querySelectorAll('#relationshipTable tbody tr');
+            
+            rows.forEach(row => {
+                row.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.02)';
+                    this.style.transition = 'transform 0.3s ease';
+                });
+                
+                row.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
